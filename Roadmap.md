@@ -9,3 +9,14 @@ Roadmap
  - [ ] Keyboard
  - [ ] Mouse
  - [ ] Gamepad
+
+## Camera
+- [x] Perspective
+- [ ] Ortographic
+
+## Gameplay
+- [ ] Camera
+ - [ ] FPS
+ - [ ] FLY
+ - [ ] Orbital
+- [ ] FPS Player Controller
