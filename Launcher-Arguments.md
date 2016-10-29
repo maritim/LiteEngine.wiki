@@ -5,6 +5,8 @@
 
 **--profiler**
 
-    Activate profiler. For more informations about the profiler, please visit the link bellow. 
+    Activate profiler. 
+    For more informations about profiler, please visit the link bellow. 
+    
 
 Profiler Documentation wiki page: [Profiler Documentation](https://github.com/maritim/LiteEngine/wiki/Profiler-Documentation).
