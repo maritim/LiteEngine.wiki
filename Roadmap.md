@@ -1,7 +1,7 @@
 Roadmap
 
 ## Development Systems
- - [ ] Profiler
+ - [x] Profiler
  - [ ] UI Stats
 
 ## Systems
