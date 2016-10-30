@@ -11,12 +11,11 @@ Roadmap
  - [ ] Gamepad
 
 ## Camera
-- [x] Perspective
-- [ ] Ortographic
+- [ ] Camera Type
+ - [x] Perspective
+ - [ ] Ortographic
 
-## Gameplay
-- [ ] Camera
+- [ ] Camera Mode
  - [ ] FPS
  - [ ] FLY
  - [ ] Orbital
-- [ ] FPS Player Controller
