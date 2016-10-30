@@ -7,7 +7,7 @@ Roadmap
 ## Systems
 - [ ] Input
  - [x] Keyboard @ [8a542b0](https://github.com/maritim/LiteEngine/commit/8a542b0b22488926b322d749861db05249525790)
- - [ ] Mouse
+ - [x] Mouse @ [3beabbf](https://github.com/maritim/LiteEngine/commit/3beabbf3f8c4910dec179e1daa01992e5316e4d2)
  - [ ] Gamepad
 
 ## Camera
