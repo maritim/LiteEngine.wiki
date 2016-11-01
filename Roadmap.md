@@ -19,3 +19,16 @@ Roadmap
  - [ ] FPS
  - [ ] FLY
  - [ ] Orbital
+
+## Support
+### Textures
+- [x] TGA
+- [x] BMP
+- [x] PNG
+- [ ] DDS
+
+### Models
+- [x] OBJ
+- [x] PLY
+- [x] DAE
+- [ ] FBX
