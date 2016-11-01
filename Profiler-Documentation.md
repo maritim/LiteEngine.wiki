@@ -19,7 +19,7 @@ Log frame #247
 		Event: "Update" -> Duration: 0.002829 (ms)
 		Event: "Render" -> Duration: 2.863562 (ms)
 			Event: "Deferred Pass" -> Duration: 2.837414 (ms)
-			Event: "ForwardPass" -> Duration: 0.023374 (ms)
+			Event: "Forward Pass" -> Duration: 0.023374 (ms)
 		Event: "Swap Buffers" -> Duration: 3.525446 (ms)
 End frame
 ```
@@ -40,7 +40,7 @@ Using [RAII](https://en.wikipedia.org/wiki/Resource_acquisition_is_initializatio
 #define PROFILER_LOGGER(NAME) ProfilerLogger profilerLoggerTemporalObject(#NAME); 
 ``` 
 
-Code examples:
+Code example:
 
 ```c++
 void Game::UpdateScene() 
