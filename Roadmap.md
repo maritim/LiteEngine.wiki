@@ -16,8 +16,8 @@ Roadmap
  - [ ] Ortographic
 
 - [ ] Camera Mode
- - [ ] FPS @ [38781bb](https://github.com/maritim/LiteEngine/commit/38781bb4d0b11b739c14a848e2a7d06ac39403ce)
- - [ ] FLY @ [38781bb](https://github.com/maritim/LiteEngine/commit/38781bb4d0b11b739c14a848e2a7d06ac39403ce)
+ - [x] FPS @ [38781bb](https://github.com/maritim/LiteEngine/commit/38781bb4d0b11b739c14a848e2a7d06ac39403ce)
+ - [x] FLY @ [38781bb](https://github.com/maritim/LiteEngine/commit/38781bb4d0b11b739c14a848e2a7d06ac39403ce)
  - [ ] Orbital
 
 ## Support
