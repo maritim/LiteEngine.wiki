@@ -10,6 +10,11 @@ Roadmap
  - [x] Mouse @ [3beabbf](https://github.com/maritim/LiteEngine/commit/3beabbf3f8c4910dec179e1daa01992e5316e4d2)
  - [x] Gamepad @ [ff44927](https://github.com/maritim/LiteEngine/commit/ff449273e8b13be3504c5352d3ac84524b7d19b4)
 
+## Scene Management
+- [ ] Scene Graph
+- [ ] Frustum Culling
+- [x] Custom File Format @ [b2d1424](https://github.com/maritim/LiteEngine/commit/b2d1424443de2a8b7a01ec3e6818f1d89b7f4cb7)
+
 ## Camera
 - [ ] Camera Type
  - [x] Perspective
