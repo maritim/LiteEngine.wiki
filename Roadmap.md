@@ -1,5 +1,8 @@
 Roadmap
 
+## Global Illumination
+- [ ] Voxel Cone Tracing
+
 ## Illumination
 - [ ] Deferred Rendering
   - [x] Directional Light @ [c41ea75](https://github.com/maritim/LiteEngine/commit/c41ea750a270b2aeccff66a06c2ca94567dade37)
