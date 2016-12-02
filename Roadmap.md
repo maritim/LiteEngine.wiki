@@ -6,7 +6,7 @@ Roadmap
 ## Illumination
 - [ ] Deferred Rendering
   - [x] Directional Light @ [c41ea75](https://github.com/maritim/LiteEngine/commit/c41ea750a270b2aeccff66a06c2ca94567dade37)
-  - [ ] Point Light
+  - [x] Point Light @ [7a67cea] (https://github.com/maritim/LiteEngine/commit/7a67ceaefad66877ce0d14208b3e5a59ade0d392)
   - [ ] Spot Light
 
 ## Scene Management
