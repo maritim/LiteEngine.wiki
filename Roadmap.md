@@ -1,9 +1,13 @@
-Roadmap
+## Platform Support
+- [x] Linux @ [b2d1424](https://github.com/maritim/LiteEngine/commit/b2d1424443de2a8b7a01ec3e6818f1d89b7f4cb7)
+- [ ] Windows
 
 ## Global Illumination
 - [ ] Voxel Cone Tracing
+ - [ ] Scene Voxelization
+ - [ ] Cone Tracing
 
-## Illumination
+## Illumination System
 - [ ] Deferred Rendering
   - [x] Directional Light @ [c41ea75](https://github.com/maritim/LiteEngine/commit/c41ea750a270b2aeccff66a06c2ca94567dade37)
   - [x] Point Light @ [7a67cea] (https://github.com/maritim/LiteEngine/commit/7a67ceaefad66877ce0d14208b3e5a59ade0d392)
@@ -11,7 +15,7 @@ Roadmap
 
 ## Scene Management
 - [ ] Scene Graph
-- [ ] Frustum Culling
+- [x] Frustum Culling @ [08d85dd](https://github.com/maritim/LiteEngine/commit/08d85dd26b57937db2afdde732e5eead062b9502)
 - [x] Custom File Format @ [b2d1424](https://github.com/maritim/LiteEngine/commit/b2d1424443de2a8b7a01ec3e6818f1d89b7f4cb7)
 
 ## Systems
