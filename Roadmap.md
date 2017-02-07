@@ -1,10 +1,10 @@
 ## Platform Support
 - [x] Linux @ [b2d1424](https://github.com/maritim/LiteEngine/commit/b2d1424443de2a8b7a01ec3e6818f1d89b7f4cb7)
-- [ ] Windows
+- [x] Windows @ [dcc26b8](https://github.com/maritim/LiteEngine/commit/dcc26b87fa5488bac64da8343815ad969f96c7c6)
 
 ## Global Illumination
 - [ ] Voxel Cone Tracing
- - [ ] Scene Voxelization
+ - [x] Scene Voxelization @ [0087f10](https://github.com/maritim/LiteEngine/commit/0087f1034c8667ffce46c3c08608f93fffc6d167)
  - [ ] Cone Tracing
 
 ## Illumination System
