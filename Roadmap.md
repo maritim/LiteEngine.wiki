@@ -10,8 +10,11 @@
 ## Illumination System
 - [ ] Deferred Rendering
   - [x] Directional Light @ [c41ea75](https://github.com/maritim/LiteEngine/commit/c41ea750a270b2aeccff66a06c2ca94567dade37)
-  - [x] Point Light @ [7a67cea] (https://github.com/maritim/LiteEngine/commit/7a67ceaefad66877ce0d14208b3e5a59ade0d392)
+  - [x] Point Light @ [7a67cea](https://github.com/maritim/LiteEngine/commit/7a67ceaefad66877ce0d14208b3e5a59ade0d392)
   - [ ] Spot Light
+- [ ] Shadows
+  - [x] Cascaded Shadow Mapping @ [aca33fd](https://github.com/maritim/LiteEngine/commit/aca33fddb038758029e21aa392a7d05ae978db97)
+  - [ ] Variance Shadow Mapping
 
 ## Scene Management
 - [ ] Scene Graph
