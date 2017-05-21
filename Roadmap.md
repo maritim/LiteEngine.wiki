@@ -23,19 +23,19 @@
 
 ## Systems
 - [x] Input
- - [x] Keyboard @ [8a542b0](https://github.com/maritim/LiteEngine/commit/8a542b0b22488926b322d749861db05249525790)
- - [x] Mouse @ [3beabbf](https://github.com/maritim/LiteEngine/commit/3beabbf3f8c4910dec179e1daa01992e5316e4d2)
- - [x] Gamepad @ [ff44927](https://github.com/maritim/LiteEngine/commit/ff449273e8b13be3504c5352d3ac84524b7d19b4)
+  - [x] Keyboard @ [8a542b0](https://github.com/maritim/LiteEngine/commit/8a542b0b22488926b322d749861db05249525790)
+  - [x] Mouse @ [3beabbf](https://github.com/maritim/LiteEngine/commit/3beabbf3f8c4910dec179e1daa01992e5316e4d2)
+  - [x] Gamepad @ [ff44927](https://github.com/maritim/LiteEngine/commit/ff449273e8b13be3504c5352d3ac84524b7d19b4)
 
 ## Camera
-- [ ] Camera Type
- - [x] Perspective
- - [ ] Ortographic
+- [x] Camera Type
+  - [x] Perspective
+  - [x] Ortographic @ [3e451ce](https://github.com/maritim/LiteEngine/commit/3e451ce4096836c2409fd5b65050cd8b75d867ee)
 
 - [ ] Camera Mode
- - [x] FPS @ [38781bb](https://github.com/maritim/LiteEngine/commit/38781bb4d0b11b739c14a848e2a7d06ac39403ce)
- - [x] FLY @ [38781bb](https://github.com/maritim/LiteEngine/commit/38781bb4d0b11b739c14a848e2a7d06ac39403ce)
- - [ ] Orbital
+  - [x] FPS @ [38781bb](https://github.com/maritim/LiteEngine/commit/38781bb4d0b11b739c14a848e2a7d06ac39403ce)
+  - [x] FLY @ [38781bb](https://github.com/maritim/LiteEngine/commit/38781bb4d0b11b739c14a848e2a7d06ac39403ce)
+  - [ ] Orbital
 
 ## Support
 ### Textures
