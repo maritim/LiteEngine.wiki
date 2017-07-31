@@ -4,8 +4,8 @@
 
 ## Global Illumination
 - [ ] Voxel Cone Tracing
- - [x] Scene Voxelization @ [0087f10](https://github.com/maritim/LiteEngine/commit/0087f1034c8667ffce46c3c08608f93fffc6d167)
- - [ ] Cone Tracing
+  - [x] Scene Voxelization @ [0087f10](https://github.com/maritim/LiteEngine/commit/0087f1034c8667ffce46c3c08608f93fffc6d167)
+  - [ ] Cone Tracing
 
 ## Illumination System
 - [ ] Deferred Rendering
