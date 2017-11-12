@@ -3,9 +3,10 @@
 - [x] Windows @ [dcc26b8](https://github.com/maritim/LiteEngine/commit/dcc26b87fa5488bac64da8343815ad969f96c7c6)
 
 ## Global Illumination
-- [ ] Voxel Cone Tracing
+- [x] Voxel Cone Tracing
   - [x] Scene Voxelization @ [0087f10](https://github.com/maritim/LiteEngine/commit/0087f1034c8667ffce46c3c08608f93fffc6d167)
-  - [ ] Cone Tracing
+  - [x] Cone Tracing @ [a4c543b](https://github.com/maritim/LiteEngine/commit/a4c543bf9b4821d6dbea19356b358ccfadc1e797)
+- [ ] Reflective Shadow Mapping
 
 ## Illumination System
 - [ ] Deferred Rendering
