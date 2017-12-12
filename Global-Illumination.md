@@ -1,4 +1,6 @@
-Lite Engine 3D is explicitly created with the ease of global illumination techniques integrations in mind.
+## Overview
+
+LiteEngine is explicitly created with the ease of global illumination techniques integrations in mind.
 
 ## Current Implementations
 
