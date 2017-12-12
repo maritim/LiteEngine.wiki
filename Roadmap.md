@@ -6,7 +6,7 @@
 - [x] Voxel Cone Tracing
   - [x] Scene Voxelization @ [0087f10](https://github.com/maritim/LiteEngine/commit/0087f1034c8667ffce46c3c08608f93fffc6d167)
   - [x] Cone Tracing @ [a4c543b](https://github.com/maritim/LiteEngine/commit/a4c543bf9b4821d6dbea19356b358ccfadc1e797)
-- [ ] Reflective Shadow Mapping
+- [x] Reflective Shadow Mapping @ [a984404](https://github.com/maritim/LiteEngine/commit/a98440445502ec76dae8472b05f58876c4439c40)
 
 ## Illumination System
 - [ ] Deferred Rendering
