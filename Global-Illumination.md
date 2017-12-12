@@ -7,7 +7,7 @@ At the moment there are two different global illumination modules implemented:
 * Reflective Shadow Mapping
 * Voxel Cone Tracing
 
-The table bellow presents the visual results of implementations.
+The table below presents the visual results of implementations.
 
 | Global Illumination Technique | Screenshots |
 | --- | --- |
