@@ -31,7 +31,7 @@
 ## Camera
 - [x] Camera Type
   - [x] Perspective
-  - [x] Ortographic @ [3e451ce](https://github.com/maritim/LiteEngine/commit/3e451ce4096836c2409fd5b65050cd8b75d867ee)
+  - [x] Orthographic @ [3e451ce](https://github.com/maritim/LiteEngine/commit/3e451ce4096836c2409fd5b65050cd8b75d867ee)
 
 - [ ] Camera Mode
   - [x] FPS @ [38781bb](https://github.com/maritim/LiteEngine/commit/38781bb4d0b11b739c14a848e2a7d06ac39403ce)
