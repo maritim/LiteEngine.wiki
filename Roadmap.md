@@ -7,15 +7,24 @@
   - [x] Scene Voxelization @ [0087f10](https://github.com/maritim/LiteEngine/commit/0087f1034c8667ffce46c3c08608f93fffc6d167)
   - [x] Cone Tracing @ [a4c543b](https://github.com/maritim/LiteEngine/commit/a4c543bf9b4821d6dbea19356b358ccfadc1e797)
 - [x] Reflective Shadow Mapping @ [a984404](https://github.com/maritim/LiteEngine/commit/a98440445502ec76dae8472b05f58876c4439c40)
+- [ ] Light Propagation Volumes
 
 ## Illumination System
 - [ ] Deferred Rendering
   - [x] Directional Light @ [c41ea75](https://github.com/maritim/LiteEngine/commit/c41ea750a270b2aeccff66a06c2ca94567dade37)
   - [x] Point Light @ [7a67cea](https://github.com/maritim/LiteEngine/commit/7a67ceaefad66877ce0d14208b3e5a59ade0d392)
   - [ ] Spot Light
+- [ ] Physically Based Rendering Model
 - [ ] Shadows
   - [x] Cascaded Shadow Mapping @ [aca33fd](https://github.com/maritim/LiteEngine/commit/aca33fddb038758029e21aa392a7d05ae978db97)
   - [ ] Variance Shadow Mapping
+
+## Post-processing System
+- [ ] Gamma Correction
+- [ ] Ambient Occlusion
+  - [ ] SSAO
+  - [ ] HBAO
+  - [ ] VXAO
 
 ## Scene Management
 - [ ] Scene Graph
