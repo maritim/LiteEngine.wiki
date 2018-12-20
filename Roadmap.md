@@ -25,6 +25,7 @@
 - [ ] Ambient Occlusion
   - [ ] SSAO
   - [ ] HBAO
+  - [ ] SAO
   - [ ] VXAO
 - [x] HDR @ [c8244ed](https://github.com/maritim/LiteEngine/commit/c8244edc6a9f90aad598d2fa468edcd3593a6df1)
 
