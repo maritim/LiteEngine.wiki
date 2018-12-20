@@ -21,12 +21,12 @@
 - [ ] Physically Based Rendering Model
 
 ## Post-processing System
-- [ ] Gamma Correction
+- [x] Gamma Correction @ [e636a99](https://github.com/maritim/LiteEngine/commit/e636a9912a321546c6dc245deafdf449936a6d66)
 - [ ] Ambient Occlusion
   - [ ] SSAO
   - [ ] HBAO
   - [ ] VXAO
-- [ ] HDR
+- [x] HDR @ [c8244ed](https://github.com/maritim/LiteEngine/commit/c8244edc6a9f90aad598d2fa468edcd3593a6df1)
 
 ## Scene Management
 - [ ] Scene Graph
