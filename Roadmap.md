@@ -23,7 +23,7 @@
 ## Post-processing System
 - [x] Gamma Correction @ [e636a99](https://github.com/maritim/LiteEngine/commit/e636a9912a321546c6dc245deafdf449936a6d66)
 - [ ] Ambient Occlusion
-  - [ ] SSAO
+  - [x] SSAO @ [fcc4b3d](https://github.com/maritim/LiteEngine/commit/fcc4b3dbede5146b98b6fe26c292ce9a194d7549)
   - [ ] HBAO
   - [ ] SAO
   - [ ] VXAO
