@@ -28,6 +28,13 @@
   - [ ] SAO
   - [ ] VXAO
 - [x] HDR @ [c8244ed](https://github.com/maritim/LiteEngine/commit/c8244edc6a9f90aad598d2fa468edcd3593a6df1)
+- [ ] Bloom
+- [ ] Depth of Field
+- [ ] Motion Blur
+- [ ] User LUT
+- [ ] Anti Aliasing
+  - [ ] FXAA
+  - [ ] MSAA
 
 ## Scene Management
 - [ ] Scene Graph
