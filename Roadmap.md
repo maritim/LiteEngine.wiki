@@ -28,7 +28,7 @@
   - [ ] SAO
   - [ ] VXAO
 - [x] HDR @ [c8244ed](https://github.com/maritim/LiteEngine/commit/c8244edc6a9f90aad598d2fa468edcd3593a6df1)
-- [ ] Bloom
+- [x] Bloom @ [b86de19](https://github.com/maritim/LiteEngine/commit/b86de19a2998ed139bcb99d84d0a477325c5dbd4)
 - [ ] Depth of Field
 - [ ] Motion Blur
 - [ ] User LUT
