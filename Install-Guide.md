@@ -47,3 +47,5 @@ Run
   * Working Directory
 
         $(ProjectDir)..\..
+
+* Copy all .dll files from **/3rdparty/bin/** into **Build/Editor/Release/**
