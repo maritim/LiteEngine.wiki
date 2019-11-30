@@ -8,13 +8,13 @@
   - [x] Cone Tracing @ [a4c543b](https://github.com/maritim/LiteEngine/commit/a4c543bf9b4821d6dbea19356b358ccfadc1e797)
 - [x] Reflective Shadow Mapping @ [a984404](https://github.com/maritim/LiteEngine/commit/a98440445502ec76dae8472b05f58876c4439c40)
 - [ ] Light Propagation Volumes
-- [ ] Screen Space Global Illumination
+- [x] Screen Space Global Illumination @ [eb87a60](https://github.com/maritim/LiteEngine/commit/eb87a60ce415a967840ff051e826eae44cb33046)
 
 ## Illumination System
-- [ ] Deferred Rendering
+- [x] Deferred Rendering
   - [x] Directional Light @ [c41ea75](https://github.com/maritim/LiteEngine/commit/c41ea750a270b2aeccff66a06c2ca94567dade37)
   - [x] Point Light @ [7a67cea](https://github.com/maritim/LiteEngine/commit/7a67ceaefad66877ce0d14208b3e5a59ade0d392)
-  - [ ] Spot Light
+  - [x] Spot Light @[9019188](https://github.com/maritim/LiteEngine/commit/9019188546097df60efe72624fdff88337b49f68)
 - [ ] Shadows
   - [x] Cascaded Shadow Mapping @ [aca33fd](https://github.com/maritim/LiteEngine/commit/aca33fddb038758029e21aa392a7d05ae978db97)
   - [ ] Variance Shadow Mapping
@@ -35,9 +35,10 @@
 - [ ] Anti Aliasing
   - [ ] FXAA
   - [ ] MSAA
+  - [ ] TAA
 
 ## Scene Management
-- [ ] Scene Graph
+- [x] Scene Graph @ [b21f81d](https://github.com/maritim/LiteEngine/commit/b21f81d198e14ba4da618c7d00d1920a09bcd7b0)
 - [x] Frustum Culling @ [08d85dd](https://github.com/maritim/LiteEngine/commit/08d85dd26b57937db2afdde732e5eead062b9502)
 - [x] Custom File Format @ [b2d1424](https://github.com/maritim/LiteEngine/commit/b2d1424443de2a8b7a01ec3e6818f1d89b7f4cb7)
 
