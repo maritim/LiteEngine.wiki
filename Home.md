@@ -1,4 +1,4 @@
-Welcome to the LiteEngine wiki!
+Welcome to LiteEngine wiki!
 
 Lite 3D Game Engine.
 
