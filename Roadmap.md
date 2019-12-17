@@ -35,7 +35,7 @@
 - [ ] Anti Aliasing
   - [ ] FXAA
   - [ ] MSAA
-  - [ ] TAA
+  - [x] TAA @ [b10d6bd](https://github.com/maritim/LiteEngine/commit/b10d6bd6bea2d380ff04f4dca8b8e24b620ce8da)
 
 ## Scene Management
 - [x] Scene Graph @ [b21f81d](https://github.com/maritim/LiteEngine/commit/b21f81d198e14ba4da618c7d00d1920a09bcd7b0)
