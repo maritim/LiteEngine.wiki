@@ -7,7 +7,7 @@
   - [x] Scene Voxelization @ [0087f10](https://github.com/maritim/LiteEngine/commit/0087f1034c8667ffce46c3c08608f93fffc6d167)
   - [x] Cone Tracing @ [a4c543b](https://github.com/maritim/LiteEngine/commit/a4c543bf9b4821d6dbea19356b358ccfadc1e797)
 - [x] Reflective Shadow Mapping @ [a984404](https://github.com/maritim/LiteEngine/commit/a98440445502ec76dae8472b05f58876c4439c40)
-- [ ] Light Propagation Volumes
+- [x] Light Propagation Volumes @ [6bae813](https://github.com/maritim/LiteEngine/commit/6bae813ac384eea75cdd22bcabbd02fe3c5f666f)
 - [x] Screen Space Global Illumination @ [eb87a60](https://github.com/maritim/LiteEngine/commit/eb87a60ce415a967840ff051e826eae44cb33046)
 
 ## Illumination System
@@ -31,7 +31,7 @@
 - [x] Bloom @ [b86de19](https://github.com/maritim/LiteEngine/commit/b86de19a2998ed139bcb99d84d0a477325c5dbd4)
 - [ ] Depth of Field
 - [ ] Motion Blur
-- [ ] User LUT
+- [x] User LUT @ [1c724d](https://github.com/maritim/LiteEngine/commit/1c724dbcffbdb6378cae39b4c51a681921b24a2a)
 - [ ] Anti Aliasing
   - [ ] FXAA
   - [ ] MSAA
