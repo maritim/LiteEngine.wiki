@@ -43,9 +43,3 @@ Run
   * Command Arguments
 
         --startscene Assets/Scenes/Prototype.scene --gamemodule Build\Editor\Release\LiteEditor.dll
-
-  * Working Directory
-
-        $(ProjectDir)..\..
-
-* Copy all .dll files from **/3rdparty/bin/** into **Build/Editor/Release/**
