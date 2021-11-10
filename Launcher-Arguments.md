@@ -8,10 +8,10 @@ Load the specified .scene file and use it as the starting scene. By default an e
 
 Loads the configuration file (.ini) specified by the path. By default "Assets/LiteEngine.ini" is loaded.
     
-    --gamemodule [path]
+    --gamemodule [name]
 
 Start the specified game module along the game engine.
 
 Current options are:
-  * Build/Editor/libLiteEditor.so on Linux - Build/Editor/Release/LiteEditor.dll on Windows
-  * Build/Templates/GameBase/libGameBase.so on Linux - Build/Templates/GameBase/Release/GameBase.dll on Windows
+  * LiteEditor
+  * GameBase
