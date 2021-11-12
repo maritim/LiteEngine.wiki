@@ -19,7 +19,7 @@ Build
         
 * Run the application using a prototype scene
 
-        ./Build/LiteEngine --startscene Assets/Scenes/Prototype.scene --gamemodule Build/Editor/libLiteEditor.so
+        ./Build/LiteEngine
 
 Windows Install Guide
 =================
@@ -35,11 +35,3 @@ Build
 * Generate the Visual Studio project using **CMake** into a new folder **/Build/**
 * Open the **LiteEngine.sln** inside **/Build/** 
 * Build only on **Release**
-
-Run
------
-
-* Add next debugging directives on project settings
-  * Command Arguments
-
-        --startscene Assets/Scenes/Prototype.scene --gamemodule Build\Editor\Release\LiteEditor.dll
